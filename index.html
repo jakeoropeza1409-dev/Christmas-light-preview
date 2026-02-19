@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Christmas Lights Preview</title>
+</head>
+<body>
+  <h1>See Your House With Christmas Lights 🎄</h1>
+
+  <input id="address" type="text" placeholder="Enter your address" size="50"/>
+  <button onclick="getHouse()">Find My House</button>
+
+  <br><br>
+  <img id="houseImage" width="600"/>
+
+  <br><br>
+  <select id="package">
+    <option value="Basic warm white roofline lights">Basic</option>
+    <option value="Deluxe red and green bushes and roof lights">Deluxe</option>
+    <option value="Premium full wrap trees roof pathway lights">Premium</option>
+  </select>
+
+  <button onclick="generateLights()">Generate Preview</button>
+
+  <br><br>
+  <img id="result" width="600"/>
+
+<script src="script.js"></script>
+</body>
+</html>
